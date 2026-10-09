@@ -14,7 +14,6 @@ import {
 } from 'lucide-react';
 import { useHealthData } from '../../context/HealthDataContext';
 import { Modal } from '../common/Modal';
-import { EmptyState } from '../common/EmptyState';
 import { StatusBadge } from '../common/StatusBadge';
 import type { SmartReminder, ReminderCategory, ReminderFrequency } from '../../types';
 

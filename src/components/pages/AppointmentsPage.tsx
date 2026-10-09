@@ -13,7 +13,6 @@ import {
 } from 'lucide-react';
 import { useHealthData } from '../../context/HealthDataContext';
 import { Modal } from '../common/Modal';
-import { EmptyState } from '../common/EmptyState';
 import { StatusBadge } from '../common/StatusBadge';
 import { getTodayDateStr } from '../../lib/demoData';
 import type { Appointment, AppointmentStatus } from '../../types';

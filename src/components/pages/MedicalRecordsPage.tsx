@@ -12,7 +12,6 @@ import {
 } from 'lucide-react';
 import { useHealthData } from '../../context/HealthDataContext';
 import { Modal } from '../common/Modal';
-import { EmptyState } from '../common/EmptyState';
 import { getTodayDateStr } from '../../lib/demoData';
 import type { MedicalRecord, RecordCategory } from '../../types';
 
